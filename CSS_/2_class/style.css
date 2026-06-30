@@ -1,0 +1,39 @@
+/* *{
+  margin: 0;
+  padding: 0;
+} */
+/* (text-align) */
+body{
+  background-color: rgb(110, 114, 68);
+}
+
+/* h1{
+  text-align: center;
+}
+h2{
+  text-align: right;
+}  */
+
+
+/* (font-whight) */
+/* p{
+  font-weight: bold;
+  font-weight: 900;
+} */
+
+/* (text-decoration) */
+/* h1{
+  text-decoration: overline;
+}
+a {
+  text-decoration: none;
+} */
+
+/* line-hight */
+p{
+  line-height: 2.0;
+}
+/* letter spasing */
+p{
+   letter-spacing: 30px;
+}

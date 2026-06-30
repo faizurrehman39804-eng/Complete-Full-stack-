@@ -1,0 +1,22 @@
+/* ⭐backround + foreground */
+h1{
+  color: aqua;
+  background-color: rgb(80, 63, 63);
+}
+
+p{
+  color: black;
+  background-color: chartreuse;
+}
+button{
+  color: aliceblue;
+  background-color: black;
+}
+
+/* 4: RGB color (3 type of value)*/
+/* syntex --> rgb(255,255,255) */
+/* h1{
+  color: rgb(255, 255, 255);
+} */
+
+/* 5: Hexadecimal color */
