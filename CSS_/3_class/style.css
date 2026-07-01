@@ -1,0 +1,41 @@
+/* Universal Selector */
+/* * {
+  font-family: 'Courier New';
+  background-color: #ff0303;
+} */
+/* ---------------------------------------------- */
+/* Elemnet Selecter */
+/* h3 ,h1{
+  color: rgb(242, 4, 4);
+} */
+/* ---------------------------------------------- */
+/* id Selcter */
+/* #login{
+  background-color: aquamarine;
+}
+#signup{
+  background-color: red;
+} */
+/* ---------------------------------------------- */
+/* class selecter */
+/* .upvote{
+  color: rgb(255, 255, 255);
+  background-color: green;
+} */
+/* ---------------------------------------------- */
+/* pseudo Class */
+/* button:hover{
+  background-color: black;
+  color: white;
+}
+a:hover{
+  text-decoration: none;
+} */
+/* ---------------------------------------------- */
+/* pseudo Element */
+h1::first-letter {
+  color: rgb(72, 255, 0);
+}
+p::first-line{
+  color: rgb(6, 94, 247);
+}
